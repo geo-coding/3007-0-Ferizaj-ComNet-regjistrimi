@@ -230,7 +230,4 @@ sed -i -e 's/\r/\n/g'
 712-1-HP1-0
 
 ```
-
-
-Layer: "kati 1 pikat projekt"
-
+797-0 nr ob
